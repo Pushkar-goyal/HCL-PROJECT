@@ -1,0 +1,8 @@
+grade,risk_band,loans,defaults,default_rate_pct
+A,Low,3452,171,4.95
+B,Low,5150,456,8.85
+C,Medium,4779,718,15.02
+D,Medium,2881,595,20.65
+E,High,1726,508,29.43
+F,High,761,290,38.11
+G,High,391,168,42.97

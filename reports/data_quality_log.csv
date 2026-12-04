@@ -1,0 +1,13 @@
+issue,rule_applied,rows_affected
+Raw rows read,None - starting point,20150
+Duplicate loan_id,"Keep first occurrence, drop the rest",150
+Inconsistent purpose text (case/spaces),strip() + lower(),1000
+"Inconsistent loan_status codes (FP, CO, D, charged off ...)",Map to Fully Paid / Default / Current,12061
+Inconsistent grade casing,Convert grade values to uppercase,0
+Mixed date format (DD-MM-YYYY),Parse both formats -> ISO date,573
+"Invalid / missing loan_amount (valid range 500-40,000)",Remove row (cannot be corrected reliably),40
+"Invalid dti (<0, >60, or missing)",Replace with overall median (17.91),20
+Missing / non-positive annual_income,"Fill with home_ownership median, then overall median; flag income_imputed=1",700
+Missing emp_length,Fill with 'Unknown',800
+Loans with status 'Current' (outcome unknown),Excluded from default analysis; saved in loans_unresolved.csv,820
+Clean rows written,Final analysis dataset,19140

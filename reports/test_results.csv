@@ -1,0 +1,20 @@
+test,result,detail
+No duplicate loan_id,PASS,0 duplicates
+No missing required fields,PASS,nulls=0
+"loan_amount in 500-40,000",PASS,
+dti in 0-60,PASS,
+annual_income > 0,PASS,
+default_flag only 0/1,PASS,
+loan_status has only 'Fully Paid' / 'Default',PASS,
+grade in A-G,PASS,
+Python total loans == SQL total loans,PASS,"python=19140, sql=19140"
+Python default count == SQL default count,PASS,"python=2906, sql=2906"
+Python total funded == SQL total funded,PASS,
+Fact rows == flat rows,PASS,
+Every fact row has a matching dim_grade row,PASS,orphans=0
+Every fact row has a matching dim_purpose row,PASS,orphans=0
+Every fact row has a matching dim_home row,PASS,orphans=0
+Every fact row has a matching dim_income_band row,PASS,orphans=0
+Every fact row has a matching dim_date row,PASS,orphans=0
+Default rate by grade is monotonic (A<B<...<G),PASS,
+Default-rate-by-grade query (SQL) matches pandas,PASS,

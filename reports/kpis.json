@@ -1,0 +1,40 @@
+{
+  "total_loans": 19140,
+  "defaulted_loans": 2906,
+  "default_rate_pct": 15.18,
+  "total_funded": 266406000.0,
+  "amount_at_default": 40426500.0,
+  "avg_loan_amount": 13918.81,
+  "default_rate_by_grade": {
+    "A": 4.95,
+    "B": 8.85,
+    "C": 15.02,
+    "D": 20.65,
+    "E": 29.43,
+    "F": 38.11,
+    "G": 42.97
+  },
+  "default_rate_by_income_band": {
+    "<30k": 17.65,
+    "30k-60k": 16.87,
+    "60k-100k": 14.7,
+    "100k+": 9.66
+  },
+  "default_rate_by_purpose": {
+    "small_business": 20.05,
+    "vacation": 17.66,
+    "medical": 17.19,
+    "other": 15.96,
+    "debt_consolidation": 14.86,
+    "credit_card": 14.32,
+    "education": 14.2,
+    "car": 14.16,
+    "home_improvement": 13.91,
+    "wedding": 12.97
+  },
+  "default_rate_by_risk_band": {
+    "Low": 7.29,
+    "Medium": 17.14,
+    "High": 33.56
+  }
+}

@@ -1,0 +1,5 @@
+income_band_id,income_band,sort_order
+1,<30k,1
+2,30k-60k,2
+3,60k-100k,3
+4,100k+,4

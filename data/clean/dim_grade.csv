@@ -1,0 +1,8 @@
+grade,grade_id,risk_band
+A,1,Low
+B,2,Low
+C,3,Medium
+D,4,Medium
+E,5,High
+F,6,High
+G,7,High
